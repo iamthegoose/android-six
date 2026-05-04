@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.lab3storage"
+    namespace = "com.example.lab4media"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.lab3storage"
+        applicationId = "com.example.lab4media"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
@@ -28,5 +28,5 @@ tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach 
 }
 
 dependencies {
-    implementation("androidx.fragment:fragment:1.8.5")
+    implementation("androidx.appcompat:appcompat:1.7.0")
 }

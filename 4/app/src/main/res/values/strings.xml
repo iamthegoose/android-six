@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Lab4Media</string>
+    <string name="title_text">Робота з медіаданими</string>
+    <string name="media_type_label">Оберіть тип медіа:</string>
+    <string name="audio_type">Audio</string>
+    <string name="video_type">Video</string>
+    <string name="demo_button">Завантажити demo</string>
+    <string name="choose_file_button">Вибрати файл з пристрою</string>
+    <string name="url_hint">Введіть URL медіафайлу</string>
+    <string name="load_url_button">Завантажити з URL</string>
+    <string name="play_button">Play</string>
+    <string name="pause_button">Pause</string>
+    <string name="stop_button">Stop</string>
+    <string name="status_label">Статус:</string>
+    <string name="status_ready">Готово до роботи</string>
+    <string name="status_media_type_changed">Тип медіа змінено</string>
+    <string name="status_demo_audio_loaded">Demo-аудіо з ресурсів завантажено</string>
+    <string name="status_demo_video_loaded">Demo-відео URL завантажено</string>
+    <string name="status_file_selected">Файл вибрано</string>
+    <string name="status_file_not_selected">Файл не вибрано</string>
+    <string name="status_url_loaded">URL завантажено</string>
+    <string name="status_invalid_url">Неправильний URL</string>
+    <string name="status_youtube_not_supported">YouTube та YouTube Music не підтримуються. Потрібне пряме посилання на файл.</string>
+    <string name="status_wrong_media_type">URL не схожий на прямий файл для вибраного типу медіа.</string>
+    <string name="status_playing">Відтворення розпочато</string>
+    <string name="status_paused">Пауза</string>
+    <string name="status_stopped">Зупинено</string>
+    <string name="status_completed">Відтворення завершено</string>
+    <string name="status_open_error">Помилка відкриття файлу</string>
+    <string name="toast_select_file_first">Спочатку виберіть файл або введіть URL</string>
+    <string name="toast_enter_url">Спочатку введіть URL</string>
+    <string name="demo_video_url">https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4</string>
+</resources>

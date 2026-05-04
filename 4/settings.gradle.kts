@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Lab3Storage"
+rootProject.name = "Lab4Media"
 include(":app")

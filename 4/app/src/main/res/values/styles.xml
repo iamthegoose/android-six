@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Lab4Media" parent="@style/Theme.AppCompat.Light.NoActionBar" />
+</resources>
