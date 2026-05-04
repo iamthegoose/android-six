@@ -1,4 +1,4 @@
-package com.example.lab2fragments
+package com.example.lab3storage
 
 import android.os.Bundle
 import android.view.LayoutInflater

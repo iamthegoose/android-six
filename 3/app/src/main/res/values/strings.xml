@@ -1,11 +1,16 @@
 <resources>
-    <string name="app_name">Lab2Fragments</string>
+    <string name="app_name">Lab3Storage</string>
     <string name="input_hint">Введіть текст</string>
     <string name="color_title">Оберіть колір тексту:</string>
     <string name="red_color">Червоний</string>
     <string name="green_color">Зелений</string>
     <string name="blue_color">Синій</string>
     <string name="ok_button">OK</string>
+    <string name="open_button">Відкрити</string>
     <string name="cancel_button">Cancel</string>
     <string name="result_title">Результат:</string>
+    <string name="saved_data_title">Збережені дані</string>
+    <string name="no_data_message">Дані відсутні</string>
+    <string name="save_success_message">Дані успішно збережено</string>
+    <string name="save_error_message">Помилка збереження даних</string>
 </resources>

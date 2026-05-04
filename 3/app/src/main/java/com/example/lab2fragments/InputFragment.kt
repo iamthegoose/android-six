@@ -1,5 +1,6 @@
-package com.example.lab2fragments
+package com.example.lab3storage
 
+import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
 import android.view.LayoutInflater
@@ -16,6 +17,7 @@ class InputFragment : Fragment() {
     private lateinit var inputEditText: EditText
     private lateinit var colorRadioGroup: RadioGroup
     private lateinit var okButton: Button
+    private lateinit var openButton: Button
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -31,6 +33,7 @@ class InputFragment : Fragment() {
         inputEditText = view.findViewById(R.id.inputEditText)
         colorRadioGroup = view.findViewById(R.id.colorRadioGroup)
         okButton = view.findViewById(R.id.okButton)
+        openButton = view.findViewById(R.id.openButton)
 
         okButton.setOnClickListener {
             val inputText = inputEditText.text.toString()
@@ -45,17 +48,60 @@ class InputFragment : Fragment() {
                 return@setOnClickListener
             }
 
-            val selectedColor = when (selectedColorId) {
-                R.id.redRadioButton -> Color.RED
-                R.id.greenRadioButton -> Color.GREEN
-                R.id.blueRadioButton -> Color.BLUE
-                else -> Color.BLACK
+            val selectedColor: Int
+            val selectedColorName: String
+
+            when (selectedColorId) {
+                R.id.redRadioButton -> {
+                    selectedColor = Color.RED
+                    selectedColorName = "RED"
+                }
+
+                R.id.greenRadioButton -> {
+                    selectedColor = Color.GREEN
+                    selectedColorName = "GREEN"
+                }
+
+                R.id.blueRadioButton -> {
+                    selectedColor = Color.BLUE
+                    selectedColorName = "BLUE"
+                }
+
+                else -> {
+                    selectedColor = Color.BLACK
+                    selectedColorName = "UNKNOWN"
+                }
             }
 
             (activity as? OnInputCompleteListener)?.onInputComplete(
                 inputText,
                 selectedColor
             )
+
+            val isSaved = StorageHelper.saveResult(
+                requireContext(),
+                selectedColorName,
+                inputText
+            )
+
+            if (isSaved) {
+                Toast.makeText(
+                    requireContext(),
+                    getString(R.string.save_success_message),
+                    Toast.LENGTH_SHORT
+                ).show()
+            } else {
+                Toast.makeText(
+                    requireContext(),
+                    getString(R.string.save_error_message),
+                    Toast.LENGTH_SHORT
+                ).show()
+            }
+        }
+
+        openButton.setOnClickListener {
+            val intent = Intent(requireContext(), StorageActivity::class.java)
+            startActivity(intent)
         }
     }
 

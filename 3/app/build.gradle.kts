@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.lab2fragments"
+    namespace = "com.example.lab3storage"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.lab2fragments"
+        applicationId = "com.example.lab3storage"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
